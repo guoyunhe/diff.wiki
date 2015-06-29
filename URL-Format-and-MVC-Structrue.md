@@ -12,12 +12,7 @@ URL `/diff`
 
 Method `GET`
 
-Request
-
-* `url`: the full URL of web page
-* `id`: id of stored link
-
-NOTE: one of `url` and `id` paramater must be given.
+`?url=http%3A%2F%2Fwikipedia.org%2F` or `?id=12345`
 
 # Link APIs
 
