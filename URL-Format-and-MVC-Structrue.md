@@ -27,18 +27,28 @@ URL `/link`
 
 Method `GET` and `POST`
 
-Request:
+`?url=http%3A%2F%2Fwikipedia.org%2F` or `?id=12345`
 
-* `url`
-* `id`
-
-Response:
-
-* `id`
-* `url`
-* `differences`
-    * `id`
-    * `url`
+```
+{
+    id: 12345,
+    url: "http%3A%2F%2Fwikipedia.org%2F",
+    differences: [
+        {
+            id: 10234,
+            url: "http%3A%2F%2Fwikipedia.org%2Fwiki%2FGNU"
+        },
+        {
+            id: 10235,
+            url: "http%3A%2F%2Fwikipedia.org%2Fwiki%2FGPL"
+        },
+        {
+            id: 10236,
+            url: "http%3A%2F%2Fwikipedia.org%2Fwiki%2FLinux"
+        }
+    ]
+}
+```
 
 ## Delete
 
@@ -48,9 +58,20 @@ URL `/link/delete`
 
 Method `POST`
 
-Request
+`?url=http%3A%2F%2Fwikipedia.org%2F` or `?id=12345`
 
-* `link_id`
+```
+{
+    success: true
+}
+```
+
+```
+{
+    success: false,
+    message: "Not Admin"
+}
+```
 
 # Difference APIs
 
