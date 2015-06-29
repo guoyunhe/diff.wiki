@@ -21,17 +21,26 @@ NOTE: one of `url` and `id` paramater must be given.
 
 # Link APIs
 
-## Links (View)
-
-## View/Diff a Link (View)
+## Retrieve
 
 URL `/link`
 
-Method `GET`
+Method `GET` and `POST`
 
+Request:
 
+* `url`
+* `id`
 
-## Delete link (API)
+Response:
+
+* `id`
+* `url`
+* `differences`
+    * `id`
+    * `url`
+
+## Delete
 
 Delete a link and all diff relation of it.
 
@@ -43,15 +52,9 @@ Request
 
 * `link_id`
 
-# Diff
+# Difference APIs
 
-## View diff (View)
-
-URL `/diff/[i:id]`
-
-Method `GET`
-
-## Add diff (API)
+## Create
 
 URL `/diff/add`
 
@@ -66,7 +69,7 @@ Return
 
 * `diff_id`
 
-## Delete diff (API)
+## Delete
 
 URL `/diff/delete`
 
@@ -76,17 +79,13 @@ Request
 
 * `diff_id`
 
-# User
+# User APIs
 
-## View user (View)
+## Create
 
-Show links, diffs and ratings of user.
+URL `/user/create`
 
-URL `/user/[i:id]`
-
-Method `GET`
-
-## Delete user (API)
+## Delete
 
 URL `/user/delete`
 
@@ -96,3 +95,17 @@ Request
 
 * `user_id`
 * `delete_content`: boolean. If delete all content (links and diffs) added by this user.
+
+## Undelete
+
+URL `/user/undelete`
+
+Method `POST`
+
+# Statistics Views
+
+## All Links
+
+## All Diffs
+
+## All Users
