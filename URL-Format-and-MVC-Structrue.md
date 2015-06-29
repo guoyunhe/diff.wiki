@@ -1,20 +1,35 @@
 # Home (View)
 
+Home page, a simple search box where you paste a URL to **diff** it.
+
 URL `/`
 
-Method GET
+Method `GET`
 
-# Link
+# Diff A Link (View)
 
-## View Link (View)
-
-URL `/link`
+URL `/diff`
 
 Method `GET`
 
 Request
 
-* `link`: the full URL of web page
+* `url`: the full URL of web page
+* `id`: id of stored link
+
+NOTE: one of `url` and `id` paramater must be given.
+
+# Link APIs
+
+## Links (View)
+
+## View/Diff a Link (View)
+
+URL `/link`
+
+Method `GET`
+
+
 
 ## Delete link (API)
 
